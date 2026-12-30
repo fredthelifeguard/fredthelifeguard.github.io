@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy: Meal Tracker and 40K Inventory</title>
+  <meta name="description" content="How Meal Tracker and 40K Inventory handle your data, including Google Drive data.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="lead">Effective December 30, 2026</p>
+  <p>This policy covers Meal Tracker and 40K Inventory, two web apps published by fredthelifeguard at <a href="https://fredthelifeguard.github.io/">fredthelifeguard.github.io</a>. On Google's sign-in screen both appear as "WH40K Inventory".</p>
+
+  <h2>Where your data is kept</h2>
+  <ul>
+    <li><strong>On your device:</strong> everything you enter is saved in your browser's storage.</li>
+    <li><strong>In your Google Drive, if you connect it:</strong> a copy of the same data, in a folder the app creates ("Meal Tracker" or "WH40K Inventory"). 40K Inventory also uploads the photos you add to that folder.</li>
+    <li>The publisher runs no server that stores your entries and has no access to your Google Drive.</li>
+  </ul>
+
+  <h2>Google user data</h2>
+  <h3>Access</h3>
+  <p>The apps request one Google permission, <code>drive.file</code>, which gives access only to files the app itself created. They do not request your name, email address, contacts or other Drive files.</p>
+  <h3>Use</h3>
+  <p>The apps use this access to save your data file (and, in 40K Inventory, your photos) and to read it back so your devices stay in sync.</p>
+  <h3>Storage</h3>
+  <p>The data stays on your device and in your own Google Drive. The Google sign-in token lasts about an hour and is kept in your browser's storage on your device.</p>
+  <h3>Staying signed in (Meal Tracker)</h3>
+  <p>So that you do not have to sign in every hour, Meal Tracker can keep a device connected. When you choose this, Meal Tracker's lookup service, which runs on Cloudflare, receives the sign-in code from Google and exchanges it for a lasting sign-in. The service encrypts that sign-in and returns it to your device, where it is kept in your browser's storage; the service's code does not keep a copy. When your hour of access runs out, your device sends the encrypted copy back and the service asks Google for a new hour. Choosing Disconnect in Settings revokes the lasting sign-in at Google. 40K Inventory does not do this; it signs in for an hour at a time.</p>
+  <h3>Sharing</h3>
+  <p>40K Inventory sends your data nowhere except your own Google Drive. Meal Tracker sends one kind of saved data elsewhere: the names, units and gram weights of foods you have saved may be sent to its lookup service, and from there to Anthropic's Claude API, to estimate whole-grain servings. Saved foods can include ones synced from your Drive file. Nothing else from that file is sent. Your data is not sold and not used for advertising. The publisher does not use it to train AI models.</p>
+  <p>The apps' use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Food lookups (Meal Tracker)</h2>
+  <p>When you type a food, that text is sent to Meal Tracker's lookup service, which runs on Cloudflare. The service sends the text to Anthropic's Claude API to work out the foods and amounts, and sends search phrases to Open Food Facts and USDA FoodData Central for nutrition figures. Dates, meal history, weight and other health entries are not sent. The lookup service's own code does not save what it receives.</p>
+  <p>These providers handle requests under their own policies: <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://world.openfoodfacts.org/privacy">Open Food Facts</a> and <a href="https://www.usda.gov/privacy-policy">USDA</a>.</p>
+
+  <h2>Other services</h2>
+  <ul>
+    <li><strong>GitHub Pages</strong> hosts the apps and this site. GitHub logs visitors' IP addresses for security purposes (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).</li>
+    <li><strong>Google Fonts</strong> supplies the apps' typefaces, so your browser contacts Google when an app loads. Google receives your IP address and browser details with that request (<a href="https://policies.google.com/privacy">Google's privacy policy</a>).</li>
+    <li>The apps contain no analytics, advertising or tracking code.</li>
+  </ul>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>Your data stays until you delete it. To remove it:</p>
+  <ul>
+    <li>Disconnect Google Drive in the app's Settings.</li>
+    <li>Delete the "Meal Tracker" or "WH40K Inventory" folder from your Drive. Deleting a photo in 40K Inventory moves it to your Drive bin.</li>
+    <li>Clear the site's data in your browser, or remove the app from your home screen.</li>
+    <li>Remove the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted here with a new date.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:fredthelifeguard@gmail.com">fredthelifeguard@gmail.com</a></p>
+
+  <footer><p><a href="https://fredthelifeguard.github.io/">Back to the apps</a></p></footer>
+</main>
+</body>
+</html>
